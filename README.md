@@ -1,3 +1,5 @@
-# Chapter 2 – Definitions and basic concepts
+# Chapter 2.1 – Definitions and basic concepts
 
-Notatki i ćwiczenia z kursu DevOps with Docker (MOOC.fi).
+- Uruchamianie kontenerów (`docker run`, `docker run -d`)
+- Przegląd obrazów i kontenerów (`docker image ls`, `docker ps -a`)
+- Zatrzymywanie i sprzątanie (`docker stop`, `docker rm`, `docker rmi`)
